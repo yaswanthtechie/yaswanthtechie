@@ -101,7 +101,7 @@
 
 <h3 align="left">Currently</h3>
 <ul>
-  <li>Building production AI systems as an AI Engineer.</li>
+  <li>Building production AI systems as an AI Engineer at Speshway Solutions.</li>
   <li>Building new AI projects and a portfolio site. Featured projects will be added here once they ship.</li>
   <li>Writing the <a href="https://github.com/yaswanthtechie/AI-Engineer-Roadmap-2k26">AI Engineer Roadmap 2026</a>.</li>
 </ul>
@@ -109,5 +109,9 @@
 <hr />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yaswanthtechie&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yaswanthtechie&show_icons=true&locale=en&layout=compact" alt="yaswanthtechie" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yaswanthtechie&" alt="yaswanthtechie" />
 </p>
