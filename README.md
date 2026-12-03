@@ -1,23 +1,18 @@
 <h1 align="center">Yaswanth Inaganti</h1>
 <h3 align="center">AI Engineer | LLM Agents, RAG and Production ML Systems</h3>
 <p align="center">Hyderabad, India</p>
-
 <p align="center">
   <a href="https://linkedin.com/in/yaswanth-inaganti" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-yaswanth--inaganti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:yaswanthinaganti9@gmail.com"><img src="https://img.shields.io/badge/Email-yaswanthinaganti9%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <!-- Add a Portfolio badge here once the site is live -->
 </p>
-
 <p align="center">
   I build AI systems designed for real-world constraints: agentic LLM workflows with safety checks and provider fallbacks,
   retrieval pipelines grounded in trusted data, and ML services with evaluation gates that keep weak models out of production.
   Currently an AI Engineer at Speshway Solutions.
 </p>
-
 <hr />
-
 <h3 align="left">What I work on</h3>
-
 <p align="left"><b>AI Engineering</b></p>
 <ul>
   <li><b>Agent orchestration:</b> stateful graph workflows with typed state, conditional routing, interrupt and resume for human approval, bounded clarification loops and a defined fallback path for every failure.</li>
@@ -28,7 +23,6 @@
   <li><b>LLM observability:</b> tracing prompts, latency, token usage and failures to debug behavior in production, not just in notebooks.</li>
   <li><b>ML lifecycle:</b> leakage-safe splits, baseline-gated model promotion, drift monitoring, experiment tracking and reproducible data and model versioning.</li>
 </ul>
-
 <p align="left"><b>System Design</b></p>
 <ul>
   <li><b>Conversational API design:</b> stateless vs server-side session trade-offs, context window budgeting and payload design for multi-turn systems.</li>
@@ -38,11 +32,8 @@
   <li><b>Service boundaries:</b> microservice contracts, health and readiness probes, versioned schema migrations and secrets kept out of code.</li>
   <li><b>Resource-aware deployment:</b> right-sizing models and runtimes for memory and cost limits, containerized services and Kubernetes manifests.</li>
 </ul>
-
 <hr />
-
 <h3 align="left">Tech Stack</h3>
-
 <p align="left"><b>Models / LLMs</b><br />
   <img src="https://img.shields.io/badge/Llama_3.3-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini" />
@@ -52,7 +43,6 @@
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat" alt="XGBoost" />
 </p>
-
 <p align="left"><b>Orchestration / Frameworks</b><br />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
@@ -60,7 +50,6 @@
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas" />
 </p>
-
 <p align="left"><b>Retrieval / Storage</b><br />
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat&logo=meta&logoColor=white" alt="FAISS" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -68,7 +57,6 @@
   <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black" alt="ClickHouse" />
   <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white" alt="MinIO" />
 </p>
-
 <p align="left"><b>MLOps / Evals / Data</b><br />
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white" alt="MLflow" />
   <img src="https://img.shields.io/badge/BentoML-000000?style=flat" alt="BentoML" />
@@ -79,7 +67,6 @@
   <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Kafka" />
   <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" alt="dbt" />
 </p>
-
 <p align="left"><b>Backend / Infra</b><br />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -90,28 +77,30 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
 </p>
-
 <p align="left"><b>Frontend</b><br />
   <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite" />
 </p>
-
 <hr />
-
 <h3 align="left">Currently</h3>
 <ul>
   <li>Building production AI systems as an AI Engineer at Speshway Solutions.</li>
   <li>Building new AI projects and a portfolio site. Featured projects will be added here once they ship.</li>
   <li>Writing the <a href="https://github.com/yaswanthtechie/AI-Engineer-Roadmap-2k26">AI Engineer Roadmap 2026</a>.</li>
 </ul>
-
 <hr />
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yaswanthtechie&show_icons=true&locale=en&layout=compact" alt="yaswanthtechie" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yaswanthtechie&show_icons=true&locale=en&hide_rank=true" alt="yaswanthtechie" />
 </p>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yaswanthtechie&" alt="yaswanthtechie" />
+</p>
+<hr />
+<p align="center">
+  <img src="./assets/glyph-iris-footer.gif" alt="Animated glyph iris" width="100%" />
+</p>
+<p align="center">
+  <sub>Thanks for visiting. Let's build something useful.</sub>
 </p>
