@@ -91,15 +91,11 @@
 </ul>
 <hr />
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yaswanthtechie&show_icons=true&locale=en&layout=compact" alt="yaswanthtechie" />
-  <img src="https://github-readme-stats.vercel.app/api?username=yaswanthtechie&show_icons=true&locale=en&hide_rank=true" alt="yaswanthtechie" />
-</p>
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yaswanthtechie&" alt="yaswanthtechie" />
 </p>
 <hr />
 <p align="center">
-  <img src="./assets/glyph-iris-footer.gif" alt="Animated glyph iris" width="100%" />
+  <img src="./glyph-iris-footer.gif" alt="Animated glyph iris" width="100%" />
 </p>
 <p align="center">
   <sub>Thanks for visiting. Let's build something useful.</sub>
