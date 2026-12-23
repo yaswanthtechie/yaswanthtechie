@@ -12,6 +12,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: sohamd22/mochi-github@v1
         with:
-          name: Yaswanth Inaganti
+          name: " "
           role: FDSE shipping agentic RAG + LLM systems to production
           fields: Agentic Workflows, FastAPI, LangChain, PGVector
