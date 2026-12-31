@@ -91,7 +91,7 @@
 <hr />
 <h3 align="left">Currently</h3>
 <ul>
-  <li>Building production AI systems as an AI Engineer at Speshway Solutions.</li>
+  <li>Building production AI systems as an AI Engineer.</li>
   <li>Building new AI projects and a portfolio site. Featured projects will be added here once they ship.</li>
   <li>Writing the <a href="https://github.com/yaswanthtechie/AI-Engineer-Roadmap-2k26">AI Engineer Roadmap 2026</a>.</li>
 </ul>
